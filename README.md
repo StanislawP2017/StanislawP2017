@@ -9,13 +9,14 @@ Computer Science student (engineering degree), focused on software engineering a
 
 ## Technical skills
 
-- **Languages:** Swift, C# (coursework)
+- **Languages:** Swift, C#
 - **Apple platforms:** SwiftUI, SwiftData, AVFoundation, PDFKit, LocalAuthentication
 - **On-device AI:** WhisperKit (Core ML speech recognition), MLX Swift (local language model), schema-constrained structured output
+- **Game development:** Unity (C#)
 - **Testing:** Swift Testing, XCTest UI tests
-- **Tools:** Xcode, Git, GitHub
+- **Tools:** Xcode, Unity, Git, GitHub
 
-## Featured project
+## Featured projects
 
 ### Imprezomat
 
@@ -24,6 +25,12 @@ An iOS app for a family-run event venue: booking calendar, event plans with a ti
 Swift · SwiftUI · SwiftData · WhisperKit · MLX · Swift Testing
 
 The repository is private while the thesis is in progress; I plan to make it public once that is possible.
+
+### [DRUG](https://github.com/Mart6DeLavi/DRUG)
+
+A 2D endless platformer made in Unity by a team of five: the game speeds up over time, with power-ups, debuffs, coins and a skin shop. I was the most active contributor to the repository.
+
+C# · Unity · team work with Git and GitHub
 
 ## Currently working on
 
